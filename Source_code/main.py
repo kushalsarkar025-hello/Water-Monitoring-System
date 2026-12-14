@@ -240,3 +240,32 @@ WATER_DATA = [
             "Monitor seasonal changes."
         ]
     },
+
+
+    {
+        "source": "Canal Water",
+        "TDS": 320.0, "pH": 7.4, "Turbidity": 7.0, "Total Hardness": 170.0,
+        "Dissolved Oxygen": 6.5, "Temperature": 26.0, "Chloride": 120.0, "Fluoride": 0.6,
+        "Nitrate": 16.0, "Iron": 0.3, "Electrical Conductivity": 510.0, "BOD": 3.5,
+        "COD": 13.0,
+        "limitations": [
+            "Agricultural runoff may be present.",
+            "Suspended particles may be high.",
+            "Microbial contamination is possible."
+        ],
+        "filtration": [
+            "Pre-filtration",
+            "Sedimentation",
+            "Sand filtration",
+            "Validated disinfection"
+        ],
+        "household": [
+            "Gardening after quality assessment",
+            "Outdoor cleaning after assessment"
+        ],
+        "precautions": [
+            "Check for pesticide contamination.",
+            "Avoid direct consumption.",
+            "Monitor nearby agricultural activity."
+        ]
+    },
