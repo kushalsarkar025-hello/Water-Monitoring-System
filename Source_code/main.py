@@ -97,4 +97,31 @@ WATER_DATA = [
             "Prevent contamination near the pond."
         ]
     },
-    
+    {
+        "source": "Tubewell Water",
+        "TDS": 420.0, "pH": 7.4, "Turbidity": 1.0, "Total Hardness": 220.0,
+        "Dissolved Oxygen": 5.5, "Temperature": 24.0, "Chloride": 130.0, "Fluoride": 0.8,
+        "Nitrate": 20.0, "Iron": 0.4, "Electrical Conductivity": 650.0, "BOD": 1.0,
+        "COD": 5.0,
+        "limitations": [
+            "May contain dissolved minerals.",
+            "Iron and hardness may be elevated.",
+            "Groundwater contaminants may be present."
+        ],
+        "filtration": [
+            "Sediment filtration",
+            "Iron removal if required",
+            "Water softening if required",
+            "RO only when testing indicates a need"
+        ],
+        "household": [
+            "Washing",
+            "Cleaning",
+            "Gardening"
+        ],
+        "precautions": [
+            "Test for arsenic and fluoride.",
+            "Check nitrate concentration.",
+            "Inspect and maintain the tubewell."
+        ]
+    },
