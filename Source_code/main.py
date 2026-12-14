@@ -211,3 +211,32 @@ WATER_DATA = [
             "Test before drinking."
         ]
     },
+
+
+    {
+        "source": "Lake Water",
+        "TDS": 300.0, "pH": 7.3, "Turbidity": 6.0, "Total Hardness": 160.0,
+        "Dissolved Oxygen": 6.0, "Temperature": 27.0, "Chloride": 100.0, "Fluoride": 0.5,
+        "Nitrate": 15.0, "Iron": 0.25, "Electrical Conductivity": 480.0, "BOD": 3.0,
+        "COD": 12.0,
+        "limitations": [
+            "Algae may develop.",
+            "Microbial contamination is possible.",
+            "Organic matter may be present."
+        ],
+        "filtration": [
+            "Coagulation and sedimentation",
+            "Sand filtration",
+            "Activated carbon if appropriate",
+            "Validated disinfection"
+        ],
+        "household": [
+            "Gardening after assessment",
+            "Cleaning after appropriate treatment"
+        ],
+        "precautions": [
+            "Check for algal blooms.",
+            "Do not consume untreated water.",
+            "Monitor seasonal changes."
+        ]
+    },
