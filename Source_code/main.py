@@ -269,3 +269,32 @@ WATER_DATA = [
             "Monitor nearby agricultural activity."
         ]
     },
+
+
+     {
+        "source": "Municipal Supply Water",
+        "TDS": 220.0, "pH": 7.2, "Turbidity": 0.5, "Total Hardness": 120.0,
+        "Dissolved Oxygen": 6.5, "Temperature": 23.0, "Chloride": 60.0, "Fluoride": 0.4,
+        "Nitrate": 8.0, "Iron": 0.1, "Electrical Conductivity": 350.0, "BOD": 0.5,
+        "COD": 3.0,
+        "limitations": [
+            "Quality may change during distribution.",
+            "Old pipes may introduce contamination.",
+            "Storage tanks may become contaminated."
+        ],
+        "filtration": [
+            "Sediment filtration if necessary",
+            "Activated carbon for suitable taste or odour issues",
+            "UV where indicated and properly maintained"
+        ],
+        "household": [
+            "Cooking after confirmation of supply quality",
+            "Cleaning",
+            "Washing"
+        ],
+        "precautions": [
+            "Check local water-quality reports.",
+            "Clean household storage tanks.",
+            "Investigate sudden changes in water quality."
+        ]
+    },
