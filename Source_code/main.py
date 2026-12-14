@@ -70,3 +70,31 @@ WATER_DATA = [
             "Use an appropriate treatment system."
         ]
     },
+    {
+        "source": "Pond Water",
+        "TDS": 350.0, "pH": 7.5, "Turbidity": 12.0, "Total Hardness": 180.0,
+        "Dissolved Oxygen": 5.0, "Temperature": 28.0, "Chloride": 110.0, "Fluoride": 0.6,
+        "Nitrate": 18.0, "Iron": 0.3, "Electrical Conductivity": 550.0, "BOD": 6.0,
+        "COD": 22.0,
+        "limitations": [
+            "May contain algae and microorganisms.",
+            "Organic contamination may be present.",
+            "Turbidity may be high."
+        ],
+        "filtration": [
+            "Pre-filtration",
+            "Coagulation and sedimentation",
+            "Sand filtration",
+            "Validated disinfection"
+        ],
+        "household": [
+            "Gardening after assessment",
+            "Outdoor cleaning after assessment"
+        ],
+        "precautions": [
+            "Avoid direct consumption.",
+            "Check for algal contamination.",
+            "Prevent contamination near the pond."
+        ]
+    },
+    
