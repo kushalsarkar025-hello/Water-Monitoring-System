@@ -182,3 +182,32 @@ WATER_DATA = [
             "Do not rely on appearance or taste."
         ]
     },
+
+    {
+        "source": "Rainwater",
+        "TDS": 35.0, "pH": 6.2, "Turbidity": 2.0, "Total Hardness": 15.0,
+        "Dissolved Oxygen": 8.0, "Temperature": 22.0, "Chloride": 8.0, "Fluoride": 0.1,
+        "Nitrate": 2.0, "Iron": 0.05, "Electrical Conductivity": 55.0, "BOD": 0.5,
+        "COD": 2.0,
+        "limitations": [
+            "May collect dust and bird droppings.",
+            "Roofing materials can contaminate water.",
+            "Storage tanks may support microbial growth."
+        ],
+        "filtration": [
+            "First-flush diversion",
+            "Sediment filtration",
+            "Activated carbon if appropriate",
+            "Validated disinfection"
+        ],
+        "household": [
+            "Gardening",
+            "Floor cleaning",
+            "Toilet flushing"
+        ],
+        "precautions": [
+            "Clean roof catchment areas.",
+            "Maintain covered storage tanks.",
+            "Test before drinking."
+        ]
+    },
