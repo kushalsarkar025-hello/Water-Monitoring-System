@@ -125,3 +125,31 @@ WATER_DATA = [
             "Inspect and maintain the tubewell."
         ]
     },
+    {
+        "source": "Submersible Water",
+        "TDS": 550.0, "pH": 7.8, "Turbidity": 0.8, "Total Hardness": 280.0,
+        "Dissolved Oxygen": 4.5, "Temperature": 26.0, "Chloride": 180.0, "Fluoride": 1.2,
+        "Nitrate": 35.0, "Iron": 0.6, "Electrical Conductivity": 850.0, "BOD": 0.8,
+        "COD": 4.0,
+        "limitations": [
+            "May contain excess dissolved solids.",
+            "Hardness may be high.",
+            "Fluoride and other geological contaminants may occur."
+        ],
+        "filtration": [
+            "Sediment filtration",
+            "Iron removal if required",
+            "RO if laboratory results justify it",
+            "UV or validated disinfection where needed"
+        ],
+        "household": [
+            "Cleaning",
+            "Washing",
+            "Gardening"
+        ],
+        "precautions": [
+            "Test for arsenic, fluoride and nitrate.",
+            "Do not assume deep water is safe.",
+            "Conduct periodic laboratory testing."
+        ]
+    },
