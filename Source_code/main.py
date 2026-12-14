@@ -153,3 +153,32 @@ WATER_DATA = [
             "Conduct periodic laboratory testing."
         ]
     },
+
+
+     {
+        "source": "Groundwater",
+        "TDS": 600.0, "pH": 7.6, "Turbidity": 1.2, "Total Hardness": 300.0,
+        "Dissolved Oxygen": 4.0, "Temperature": 25.0, "Chloride": 220.0, "Fluoride": 1.5,
+        "Nitrate": 40.0, "Iron": 0.8, "Electrical Conductivity": 950.0, "BOD": 1.2,
+        "COD": 6.0,
+        "limitations": [
+            "May contain naturally occurring minerals.",
+            "Arsenic and fluoride contamination are possible.",
+            "Nitrate contamination may occur."
+        ],
+        "filtration": [
+            "Treatment selected after laboratory analysis",
+            "Specific arsenic or fluoride removal if required",
+            "RO if justified by testing",
+            "Validated disinfection"
+        ],
+        "household": [
+            "Washing after suitability assessment",
+            "Cleaning after suitability assessment"
+        ],
+        "precautions": [
+            "Test for arsenic and heavy metals.",
+            "Check nitrate and fluoride.",
+            "Do not rely on appearance or taste."
+        ]
+    },
